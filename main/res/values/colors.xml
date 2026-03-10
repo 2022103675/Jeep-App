@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App Fixed Colors -->
+    <color name="accent_red">#E53935</color>
+    <color name="badge_yellow">#FFC107</color>
+    <color name="badge_blue">#2196F3</color>
+    <color name="progress_start">#1E88E5</color>
+    <color name="progress_end">#E53935</color>
+
+    <!-- Mode Specific Base Colors -->
+    <color name="dark_bg">#1A1110</color>
+    <color name="dark_card">#251B1A</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#A79B9A</color>
+    <color name="dark_btn_secondary">#332928</color>
+    <color name="dark_stroke">#403534</color>
+    <color name="dark_nav_item">#251B1A</color>
+
+    <color name="light_bg">#F8F8F8</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_text_primary">#121212</color>
+    <color name="light_text_secondary">#757575</color>
+    <color name="light_btn_secondary">#E0E0E0</color>
+    <color name="light_stroke">#D1D1D1</color>
+
+    <color name="splash_bg">#F8F8F8</color>
+
+    <!-- Fallback colors to prevent build errors -->
+    <color name="card_bg">@color/light_card</color>
+    <color name="text_secondary">@color/light_text_secondary</color>
+
+    <!-- Dashboard / Map Card (Dark element in Light Mode) -->
+    <color name="deep_card_bg">#1E1615</color>
+    <color name="deep_card_text">#A79B9A</color>
+
+    <!-- Theme Semantic Attributes -->
+    <attr name="appBackgroundColor" format="color" />
+    <attr name="appCardColor" format="color" />
+    <attr name="appTextColorPrimary" format="color" />
+    <attr name="appTextColorSecondary" format="color" />
+    <attr name="appInputFieldBg" format="color" />
+    <attr name="appSecondaryBtnColor" format="color" />
+    <attr name="appStrokeColor" format="color" />
+    <attr name="appNavItemColor" format="color" />
+    <attr name="appOnNavItemColor" format="color" />
+    <attr name="appMapCardColor" format="color" />
+    <attr name="appLoadingCardColor" format="color" />
+    <attr name="appProgressStart" format="color" />
+    <attr name="appProgressEnd" format="color" />
+    <attr name="appProgressBackground" format="color" />
+</resources>

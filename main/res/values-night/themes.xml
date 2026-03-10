@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.JeepApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_200</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Custom attributes for Dark Mode -->
+        <item name="appBackgroundColor">@color/dark_bg</item>
+        <item name="appCardColor">@color/dark_card</item>
+        <item name="appTextColorPrimary">@color/dark_text_primary</item>
+        <item name="appTextColorSecondary">@color/dark_text_secondary</item>
+        <item name="appInputFieldBg">@color/dark_btn_secondary</item>
+        <item name="appSecondaryBtnColor">@color/dark_btn_secondary</item>
+        <item name="appStrokeColor">@color/dark_stroke</item>
+
+        <!-- Dashboard / Nav Item Colors for Dark Mode -->
+        <item name="appNavItemColor">@color/dark_nav_item</item>
+        <item name="appOnNavItemColor">@color/dark_text_primary</item>
+
+        <item name="appMapCardColor">@color/dark_card</item>
+        <item name="appLoadingCardColor">@color/dark_bg</item>
+
+        <!-- Loading Bar Colors for Dark Mode -->
+        <item name="appProgressStart">@color/progress_start</item>
+        <item name="appProgressEnd">@color/progress_end</item>
+        <item name="appProgressBackground">#2C2423</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/appBackgroundColor</item>
+    </style>
+</resources>
